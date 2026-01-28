@@ -18,58 +18,46 @@ components:
 external_components: []
 monitoring: true
 operand_images:
-  addon_manager: "quay.io/stolostron/addon-manager@sha256:caf5ffd4eca56c5741e638f800964d3da4ff4dd9fd01ac991a78462e6a010220"
-  apiserver_network_proxy: "quay.io/stolostron/apiserver-network-proxy@sha256:dc74c7c67ca851f50b83d7a03f91d028214fd8a941f12edd4411b860dc7b763d"
-  assisted_image_service: "quay.io/stolostron/assisted-image-service@sha256:b58891c3de0a63e5b53238a78f71c2461256a9bff73971e0e9553bddb8c71853"
-  assisted_installer_agent: "quay.io/stolostron/assisted-installer-agent@sha256:a9b31ab5e41986ecf464613d285e9bd7c5518b94e238f6da5c8d8fabd03742a6"
-  assisted_installer_controller: "quay.io/stolostron/assisted-installer-controller@sha256:b8cbd23e4615d6dc60d4701d947c9bd154bb57abd046f9c528bfad28c815fca5"
-  assisted_installer: "quay.io/stolostron/assisted-installer@sha256:ad8626590a8178611aca379f9396f3606bf16a91780d103938c1606a6bf81f71"
-  assisted_service_8: "quay.io/stolostron/assisted-service-el8@sha256:8a817c1d79fa6afd88c82ad0c7ef82501dc8080cbca85452e405a38913d7628d"
-  assisted_service_9: "quay.io/stolostron/assisted-service@sha256:c45eea08d53967de089567dac526ad694f424b50bee4ceb107a306953c050a55"
-  aws_encryption_provider: "quay.io/stolostron/aws-encryption-provider@sha256:83f11e28004fcbb31d7ec6c34ef2d2ec7dd8fc175c5e0135f6ace9894c65bfd0"
-  backplane_must_gather: "quay.io/stolostron/backplane-must-gather@sha256:72c5ae6e669a1b90699644e1cd5283bbaffe8372cc83fdfb0c646a93aaaae1ab"
-  backplane_operator: "quay.io/stolostron/backplane-operator@sha256:c7567d9d0da279f6616b95ce9d130dfcdae073c04c598f2f3e112f73dae8b820"
-  backplane_operator_test: "quay.io/stolostron/backplane-operator-test@sha256:fd0a645124a8ca6588df9b0d588316aa232a5d02902823127ebf7f278c870043"
-  cluster_api_provider_agent: "quay.io/stolostron/cluster-api-provider-agent@sha256:e2b52112f6ae5f16b8349cb80b244c739e5ac1bd41872d08379698a04c78a0d8"
-  cluster_api_provider_aws: "quay.io/stolostron/cluster-api-aws-controller@sha256:22a57cf5b74d0692025f0b0f57c5f28f8b492ea13295e9101b63f57766ffff38"
-  cluster_api_provider_azure: "quay.io/stolostron/cluster-api-provider-azure@sha256:f6e780adc1bf3fe64303fcb8c5d080ab639e62c62d0577a1bbae5b5f5bfa393d"
-  cluster_api_provider_kubevirt: "quay.io/stolostron/cluster-api-provider-kubevirt@sha256:44f8bb72b975456d4151a88a560fc525ad6f4da7968a38e94a86b6dd77d3c543"
-  cluster_api_provider_openshift_assisted_bootstrap: "quay.io/stolostron/cluster-api-provider-openshift-assisted-bootstrap@sha256:f34471944a9535672ea97eeb2e73cb3c48583de6819a025c5c7aff3384a82755"
-  cluster_api_provider_openshift_assisted_control_plane: "quay.io/stolostron/cluster-api-provider-openshift-assisted-control-plane@sha256:6a74882c85b782f099eda7bd23344330a8899a7f9cb354a71fec41a5209478be"
-  cluster_api: "quay.io/edge-infrastructure/cluster-api:v2.10"
-  clusterclaims_controller: "quay.io/stolostron/clusterclaims-controller@sha256:8a3945e3127328e6f20fab5e250f320e27c0f517e564838c7bb83a50b59ac019"
-  cluster_curator_controller: "quay.io/stolostron/cluster-curator-controller@sha256:c97ad90fd198b234301b367bc48c2b690562711f3f0ecfa14388169b28f7b424"
-  cluster_image_set_controller: "quay.io/stolostron/cluster-image-set-controller@sha256:2cea7a3dadb3f58671411ef110de3c276edd99e9ad5f794fb492cdbd89cae676"
-  clusterlifecycle_state_metrics: "quay.io/stolostron/clusterlifecycle-state-metrics@sha256:f50790d626b67ba32b2e8f47ba75d6895a54a24c7e27ede016f449aca3c05e3f"
-  cluster_proxy_addon: "quay.io/stolostron/cluster-proxy-addon@sha256:674abd3cf9b3b953a4103d5c1ced32d65e70e17fc200a63c7cc65bcfb4e662c4"
-  cluster_proxy: "quay.io/stolostron/cluster-proxy@sha256:1fc3e70e679a052d4fe1a50f268e6b3ef5a8fc17102df2edc5e38ba714aa194a"
-  console_mce: "quay.io/stolostron/console-mce@sha256:cf3111376c5f337a1b167b48fb5c9eb7e96528edffded6614bd4070e85dd0910"
-  discovery_operator: "quay.io/stolostron/discovery-operator@sha256:e6eb524c1208ab40cb0b5201a3ba4135330de91f918a76ccc3ac3693d6851122"
-  discovery_operator_tests: "quay.io/stolostron/discovery-operator-tests@sha256:12617e4bef1b742b061f9a3223fcf8e9458b817467f0d551c421d14e5dab3111"
-  discovery_testserver: "quay.io/stolostron/discovery-testserver@sha256:fea15ba83dd90d4f7b71fa248319cd902b967e8e140ab7b25090c6459f1b77e1"
-  foundation_e2e: "quay.io/stolostron/foundation-e2e@sha256:b5502848bee71b7fb9f4b1a54f00ccbdf77a9ecbb5e3e7bfad815057f2c55e2f"
-  helloprow_go: "quay.io/stolostron/helloprow-go@sha256:e055ab3773a248c22dbde9847a3289e8512ccc85c6e9015544fc4f59d14b9cad"
-  helloworld: "quay.io/stolostron/helloworld@sha256:a790795409f6e781f506b6a63f39f7d344f01efa30c3de87b1727dc2010d5bbf"
-  hypershift_addon_operator_canary_test: "quay.io/stolostron/hypershift-addon-operator-canary-test@sha256:23688632b790d8961c2ef8ee2b1dd262e9d965a0a38b8b6eaa43851ecc4e75c1"
-  hypershift_addon_operator: "quay.io/stolostron/hypershift-addon-operator@sha256:3365d2315aae4cac464a8c319cc40b0b98665918be86f696e6c115767ce8f7ac"
-  hypershift_operator: "quay.io/stolostron/hypershift-operator@sha256:cc84043bbe37bfcb5aabc8d31b29523231fb94488d6d8692f5de5acf137c7534"
-  image_based_install_operator: "quay.io/stolostron/image-based-install-operator@sha256:3470a53cb5f337f8450109237961c258d7ad6f516313b88edf131c6797756161"
-  ip_address_manager: "quay.io/stolostron/ip-address-manager@sha256:6f06170c1684fdd234ef8edbb65b73b47affbec609800493d427d5169b7dfe22"
-  kube_rbac_proxy_mce: "quay.io/stolostron/kube-rbac-proxy-mce@sha256:365124bd4e035bb8b7b6b2c6bbb861f69a25a5217b03e8d120cd717e9fe18822"
-  managedcluster_import_controller: "quay.io/stolostron/managedcluster-import-controller@sha256:64ee526629b3605f7819c74cad14951293d1b47b93dfa7188c8149fde6ad6323"
-  managed_serviceaccount_e2e: "quay.io/stolostron/managed-serviceaccount-e2e@sha256:e983d2cd7f240dbbe47612055185873ffa63e5ac34083732557cdf2c20bc8a1a"
-  managed_serviceaccount: "quay.io/stolostron/managed-serviceaccount@sha256:cefa8932e31bad17ed0c7ee739f024dd94681887c704ca8275c44c710cb4b19a"
-  multicloud_manager: "quay.io/stolostron/multicloud-manager@sha256:c5d5d50c30d374fdfc43902b640c543ef2cdeb24a1420e2c9f870ee5882beaeb"
-  openshift_hive: "quay.io/stolostron/hive@sha256:86ff94d3e7c174ac4d6818183c66791edc7638965dd09e2d41172609c81f451f"
-  ose_aws_cluster_api_controllers_rhel9: "quay.io/stolostron/ose_aws_cluster_api_controllers_rhel9@sha256:5bdd5905d5a6c6a611df6bf0aa0caf22eb768c938b52ae6a733ed5277c6e1c22"
-  ose_baremetal_cluster_api_controllers_rhel9: "quay.io/metal3-io/cluster-api-provider-metal3:v1.10.3"
-  ose_cluster_api_rhel9: "quay.io/edge-infrastructure/cluster-api:v2.10"
-  placement: "quay.io/stolostron/placement@sha256:a8fb096766163bc45943de998cf57293f61eab3ab4e14730e030ebd2414c1e72"
-  postgresql_12: "quay.io/stolostron/postgresql-12-centos7@sha256:94727d70e0afbf4e167e078744f3a10ac9d82edc553d57b0ecbb5443264f07e1"
-  provider_credential_controller: "quay.io/stolostron/provider-credential-controller@sha256:637248347de70b1debe011816cdbd171d09f9a86fc61b31e316827900c3d4697"
-  registration_operator: "quay.io/stolostron/registration-operator@sha256:c97d1d29844dc0aac68de600a19c6c9006cbabea64b9a3f06218d3f07573eb13"
-  registration: "quay.io/stolostron/registration@sha256:d1ae6c40d32a504c2405258a2b2b47bf82a60c63c7995c7d5710ed01ab23c82f"
-  work: "quay.io/stolostron/work@sha256:8be6b402cdad32c05669bed7ee5cd3f3a17edbfb94770e7b6a0a46c625d521ec"
-operator_image: "quay.io/stolostron/backplane-operator@sha256:c7567d9d0da279f6616b95ce9d130dfcdae073c04c598f2f3e112f73dae8b820"
-operator_version: 2.10.0
-pull_secret: "e30K"
+  addon_manager: quay.io:443/acm-d/addon-manager-rhel9@sha256:e324f26112b35478ba008d99635feb5ee84e1ddb5d55cc24e5298a7f726bf274
+  assisted_image_service: quay.io:443/acm-d/assisted-image-service-rhel9@sha256:5f41abafe6e982b22353fd41fe01be9da4ea480fe412124b3f88f75c69b310aa
+  assisted_installer: quay.io:443/acm-d/assisted-installer-rhel9@sha256:85b6773e31d01fe9182248315aa17c5d5cacd03e3bd55b77592dba90b99d9b81
+  assisted_installer_agent: quay.io:443/acm-d/assisted-installer-agent-rhel9@sha256:bbc8bf25847bb8b18f840b56afe394b8b10f2ba874e1a65df2e11b0029321603
+  assisted_installer_controller: quay.io:443/acm-d/assisted-installer-controller-rhel9@sha256:52220ed5e4b12def3536aab4617e8dd43311477db2f3605da6d1b1bc0c41a228
+  assisted_service_9: quay.io:443/acm-d/assisted-service-9-rhel9@sha256:2a9545c01f4d71536e54719e98d54fa8653d23ac7d96492e84e602494d456ac9
+  azure_service_operator_rhel9: quay.io:443/acm-d/azure-service-operator-rhel9@sha256:413f74336fdcbe1853823c51948930e9c6921c7bc82bd1c81c60707a6b15fe1a
+  backplane_must_gather: quay.io:443/acm-d/must-gather-rhel9@sha256:a80121f315fafa01c5330286152ede2f598aad9067aabbea76a71ad3951af739
+  backplane_operator: quay.io:443/acm-d/backplane-rhel9-operator@sha256:63e599e1e792d3a207944ad867254bad2a7b7fee35b8bc04650cd421de5d2f6b
+  cluster_api_provider_agent: quay.io:443/acm-d/cluster-api-provider-agent-rhel9@sha256:0b3f1048ab2d24ab205d7a8492edabcd1292e558c800b296dbdb663f78b1aa71
+  cluster_api_provider_aws_rhel9: quay.io:443/acm-d/cluster-api-provider-aws-rhel9@sha256:9947d4eed203c830fd7733f7b8401dc23813c6496aef8fe5514b6e425c079c23
+  cluster_api_provider_azure_rhel9: quay.io:443/acm-d/cluster-api-provider-azure-rhel9@sha256:f2f18907416303af0abeb615270881e162695ecefd5091a2e23aa02fbf8f6f3e
+  cluster_api_provider_kubevirt: quay.io:443/acm-d/cluster-api-provider-kubevirt-rhel9@sha256:26466bbc0b12d62e1ee24610fbf13c6138bc80a8f720732bfe1fb2ad70457b9a
+  cluster_api_provider_openshift_assisted_bootstrap: quay.io:443/acm-d/capoa-bootstrap-rhel9@sha256:5305e1d8d2a97edad891f0f93e1c72a76566b3dd57584ca01c2e46daa2ed8be4
+  cluster_api_provider_openshift_assisted_control_plane: quay.io:443/acm-d/capoa-control-plane-rhel9@sha256:7a63d45f5a3dabccc05269eeee6a888414541e5c167fb0d13520f7047474549e
+  cluster_curator_controller: quay.io:443/acm-d/cluster-curator-controller-rhel9@sha256:2e448b5940ab716d0d32ae64a11340b9de37d4f128729c4a05177887ef7bb066
+  cluster_image_set_controller: quay.io:443/acm-d/cluster-image-set-controller-rhel9@sha256:dba679cad417fa54b2965020e2a9f8e1bed8e021872d0d0dac77a79f6d1f69c2
+  cluster_proxy: quay.io:443/acm-d/cluster-proxy-rhel9@sha256:1e2173575469a5820f3283c56b6361f30399864035cb0c2f4fd0d25ec39a6746
+  clusterclaims_controller: quay.io:443/acm-d/clusterclaims-controller-rhel9@sha256:26c862f614402f394247d32918d057a4ad06d566536e8f0ecfedf2df2e5d2cb8
+  clusterlifecycle_state_metrics: quay.io:443/acm-d/clusterlifecycle-state-metrics-rhel9@sha256:2c68a1d07135e308ba84652dd9e3677772703528143b39b4b42d879b55269675
+  console_mce: quay.io:443/acm-d/console-mce-rhel9@sha256:00237f00ab1287c473607fcec3cc042f79f52abaf098a8e81714a36530b1a80d
+  discovery_operator: quay.io:443/acm-d/discovery-rhel9@sha256:431b0f7e733cd5639c2334df30d9e32781b567a1bdae241a87a773d384188d76
+  hypershift_addon_operator: quay.io:443/acm-d/hypershift-addon-rhel9-operator@sha256:c06d1d48b9a45ab8767588e6b9231e17659d522090fdc59c6e845d236c56bd39
+  hypershift_cli: quay.io:443/acm-d/hypershift-cli-rhel9@sha256:da90839133da2e2b35b86d8cee24887ff5d6d0b52ebb982f6be2243648661896
+  hypershift_operator: quay.io:443/acm-d/hypershift-rhel9-operator@sha256:58c2adfdda4d1ae4b0e49a01c860dc2b5157b3bb19e23ef698355d7890e7e34d
+  image_based_install_operator: quay.io:443/acm-d/image-based-install-rhel9@sha256:e1c6e9601d06f25592b8accea7d927aeae6225d24103f64c1b7040056cba770d
+  kube_rbac_proxy_mce: quay.io:443/acm-d/kube-rbac-proxy-mce-rhel9@sha256:d0324f1f7ae72ae415b4bb2323eebbc3a19e0a63c8d06cd2c81484a9d1a3ac9d
+  managed_serviceaccount: quay.io:443/acm-d/managed-serviceaccount-rhel9@sha256:777ecae5f50467d7946e99130ad55566e47361f089ea9bbe6eae5fc5f9b45148
+  managedcluster_import_controller: quay.io:443/acm-d/managedcluster-import-controller-rhel9@sha256:1c75920b352fcc2aa376fd20f00dc85fc483ec3b02b05e9d20ca8a25f32f77c7
+  mce_capi_webhook_config_rhel9: quay.io:443/acm-d/mce-capi-webhook-config-rhel9@sha256:137d550766cfbc0b44769ae56f1b7c2ba8812f9f3a8085dc9d604385aa77be8e
+  multicloud_manager: quay.io:443/acm-d/multicloud-manager-rhel9@sha256:8ee3f78ebf8afdc3bd598a3e50ee37b00435ec1c272710ecc82b1460d31d5233
+  openshift_hive: quay.io:443/acm-d/hive-rhel9@sha256:63d4cb7c24845b00fbfc777f87b4b3b7d94ba79ff83b9247783fb9b10e48efc1
+  ose_baremetal_cluster_api_controllers_rhel9: quay.io:443/acm-d/ose-baremetal-cluster-api-controllers-rhel9@sha256:465b71fbc0df5605af83cdc0045fe8730a35057981cdd7b81bbb7a2765cd6b19
+  ose_cluster_api_rhel9: quay.io:443/acm-d/ose-cluster-api-rhel9@sha256:38ac4996b105e582cadfd6f78403f068a064c50f0da1e52a4249f4d034997e92
+  placement: quay.io:443/acm-d/placement-rhel9@sha256:474cf684af0042ce402b49dd8c1e1018d867832825100076d18176476cd76e15
+  postgresql_13: registry.redhat.io/rhel9/postgresql-13@sha256:87efd49e2cb5ad857dffb126f4b365bd790fd722bcd4acf1e936287ec46d2816
+  provider_credential_controller: quay.io:443/acm-d/provider-credential-controller-rhel9@sha256:a856debf922f831cc8b6091fef48abd48e6e158551facca5bbb6ef8e91ca8d47
+  registration: quay.io:443/acm-d/registration-rhel9@sha256:78be3db911bbb2e576c099a863013a21a0803d1c5be1b6754a6e2bc188dd78ca
+  registration_operator: quay.io:443/acm-d/registration-operator-rhel9@sha256:835d6817f49427526e9e5eaf8c4dfac2ce66571a5c83bc26ee19eec5ad86bde2
+  work: quay.io:443/acm-d/work-rhel9@sha256:2365f0e5ac369d286048db7e2e6ccee3205bf84aa5253927c12faabc3b4eba90
+operator_image: quay.io:443/acm-d/backplane-rhel9-operator@sha256:63e599e1e792d3a207944ad867254bad2a7b7fee35b8bc04650cd421de5d2f6b
+operator_version: 2.11.0
+pull_secret: e30K
